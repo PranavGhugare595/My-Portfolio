@@ -771,3 +771,135 @@ img {
         grid-template-columns: 1fr;
     }
 }
+
+
+/* =========================================
+   EDUCATION SECTION
+========================================= */
+
+.education-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 22px;
+}
+
+.education-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 22px;
+    padding: 28px;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    transition: 0.3s ease;
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.12);
+}
+
+/* Education Icon */
+
+.education-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--primary-color);
+    background-color: rgba(56, 189, 248, 0.1);
+    border-radius: 12px;
+    font-size: 25px;
+}
+
+/* Education Details */
+
+.education-details {
+    flex: 1;
+}
+
+.education-year {
+    color: var(--primary-color);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.education-details h3 {
+    color: var(--text-color);
+    font-size: 19px;
+    margin: 7px 0;
+}
+
+.education-details h4 {
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+.education-details p {
+    color: var(--secondary-color);
+    font-size: 14px;
+    margin-bottom: 5px;
+    line-height: 1.6;
+}
+
+.education-details p strong {
+    color: var(--primary-color);
+}
+
+/* Current Education Status */
+
+.education-status {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 5px 12px;
+    color: var(--primary-color);
+    background-color: rgba(56, 189, 248, 0.1);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* Responsive Design */
+
+@media screen and (max-width: 768px) {
+    .education-container {
+        gap: 18px;
+    }
+
+    .education-card {
+        padding: 22px;
+        gap: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .education-card {
+        padding: 20px 15px;
+        gap: 14px;
+    }
+
+    .education-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+
+    .education-details h3 {
+        font-size: 16px;
+    }
+
+    .education-details h4 {
+        font-size: 13px;
+    }
+
+    .education-details p {
+        font-size: 12px;
+    }
+}
