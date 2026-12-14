@@ -903,3 +903,136 @@ img {
         font-size: 12px;
     }
 }
+
+
+/* =========================================
+   CONTACT SECTION
+========================================= */
+
+.contact-content {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+.contact-info h3,
+.contact-message h3 {
+    color: var(--text-color);
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.contact-info>p,
+.contact-message>p {
+    color: var(--secondary-color);
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+/* Contact Cards */
+
+.contact-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 18px;
+    margin-bottom: 15px;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    transition: 0.3s ease;
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--primary-color);
+    box-shadow: 0 0 18px rgba(56, 189, 248, 0.1);
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--primary-color);
+    background-color: rgba(56, 189, 248, 0.1);
+    border-radius: 10px;
+    font-size: 21px;
+}
+
+.contact-card h4 {
+    color: var(--text-color);
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.contact-card a {
+    color: var(--secondary-color);
+    font-size: 13px;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+    transition: 0.3s ease;
+}
+
+.contact-card a:hover {
+    color: var(--primary-color);
+}
+
+/* Contact Message Card */
+
+.contact-message {
+    padding: 35px;
+    background-color: var(--card-background);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-message .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    align-self: flex-start;
+    margin-top: 10px;
+}
+
+/* Responsive Contact Section */
+
+@media screen and (max-width: 768px) {
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .contact-message {
+        padding: 25px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .contact-info h3,
+    .contact-message h3 {
+        font-size: 19px;
+    }
+
+    .contact-card {
+        padding: 15px;
+        gap: 12px;
+    }
+
+    .contact-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 18px;
+    }
+}
